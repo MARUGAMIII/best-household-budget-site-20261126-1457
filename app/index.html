@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hearth & Ledger — a household budget site for the Alvarez family: track spending, plan envelopes, pay bills on time and save for what matters.">
+<title>Hearth &amp; Ledger — Household Budget</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/dashboard"><span class="brand-mark" aria-hidden="true">⌂</span> Hearth <span class="amp">&amp;</span> Ledger</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#/dashboard" data-page="dashboard">Dashboard</a>
+      <a href="#/transactions" data-page="transactions">Transactions</a>
+      <a href="#/budgets" data-page="budgets">Budgets</a>
+      <a href="#/bills" data-page="bills">Bills</a>
+      <a href="#/goals" data-page="goals">Goals</a>
+      <a href="#/reports" data-page="reports">Reports</a>
+      <a href="#/guide" data-page="guide">Guide</a>
+    </nav>
+  </div>
+  <p class="household-line wrap">The Alvarez household · Maya, Daniel &amp; Sofia (9) · Every dollar has a job.</p>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Hearth &amp; Ledger — a budget kept at home, by the household, for the household. All data stays in your browser; nothing is sent anywhere.</p>
+    <p><button class="btn ghost small" id="reset-demo" type="button">Reset sample data</button></p>
+  </div>
+</footer>
+</body>
+</html>
